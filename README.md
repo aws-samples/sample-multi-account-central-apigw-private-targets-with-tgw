@@ -176,7 +176,7 @@ Here are example commands that can be used:
 
 ## Security Recommendations
 
-This sample is not production-ready and is created only to show how to use Amazon API Gateway REST API, as a front door for two services residing in separate AWS accounts with an AWS Tranist Gateway connection. When deploying in a production environment, the following should be considered.
+This sample is not production-ready and is created only to show how to use Amazon API Gateway REST API, as a front door for two services residing in separate AWS accounts with an AWS Transit Gateway connection. When deploying in a production environment, the following should be considered.
 
 1. Logging for the VPC, Elastic Load Balancers and API Gateway
 
